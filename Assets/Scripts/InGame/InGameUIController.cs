@@ -1,10 +1,16 @@
+using System.Collections;
 using UnityEngine;
+using TMPro;
 
 public class InGameUIController : MonoBehaviour
 {
     [Header("UIObjectes")]
     [SerializeField] private GameObject CommandUI;
     [SerializeField] private GameObject AttackUI;
+    [SerializeField] private TextMeshProUGUI _weakText;
+    [SerializeField] private HPBar _enemyHpBar;
+    [SerializeField] private GameObject _weakImage;
+    public HPBar EnemyHpBar { get { return _enemyHpBar; } }
 
     public void ShowCommandUI()
     {
@@ -35,5 +41,24 @@ public class InGameUIController : MonoBehaviour
     {
         AttackUI.SetActive(false);
         CommandUI.SetActive(false);
+    }
+
+    public void ShowStateText(string text)
+    {
+        _weakText.gameObject.SetActive(true);
+        _weakText.text = text;
+        StartCoroutine(WeakAnimation(_weakText.gameObject));
+    }
+
+    private IEnumerator WeakAnimation(GameObject obj)
+    {
+        yield return new WaitForSeconds(1f);
+        obj.SetActive(false);
+    }
+
+    public void ShowWeakImage()
+    {
+        _weakImage.SetActive(true);
+        StartCoroutine(WeakAnimation(_weakImage.gameObject));
     }
 }

@@ -1,7 +1,7 @@
 public enum AttackType
 {
     fire,
-    water,
+    Cold,
     lightning,
     wind,
     white,

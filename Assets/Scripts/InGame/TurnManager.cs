@@ -37,7 +37,6 @@ public class TurnManager : SingletonBehaviour<TurnManager>
         }
         else
         {
-            _inGameUIController.HidePlayerTurnUI();
             BattleManager.Instance.AttackToPlayer();
         }
     }

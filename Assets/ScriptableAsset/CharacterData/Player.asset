@@ -16,7 +16,10 @@ MonoBehaviour:
   CharacterPrefab: {fileID: 542890193377047038, guid: 5a8de1408ebc2944b91f8cc6ecab8340, type: 3}
   WeekType: 5
   isPlayer: 1
-  DeathCount: 10
+  DeathCount: 3
   AttackCount: 1
   SkillDatas:
   - {fileID: 11400000, guid: 77bb5facb71e8c4409fa83d8231682b3, type: 2}
+  - {fileID: 11400000, guid: d15ee398aaea0804ea278a38384c8919, type: 2}
+  - {fileID: 11400000, guid: 0b34cfcc29cc71542b323d36c077bf59, type: 2}
+  - {fileID: 11400000, guid: 361411a92c085d940859ef2f153e04da, type: 2}

@@ -7,6 +7,7 @@ public class SkillData : ScriptableObject
     public string SkillName;
     public Sprite Icon;
     public AttackType AttackType;
+    public string AttackType_Korean;
     public int DamageCount;
     public bool IsEnemyOnlySkill;
 }

@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: F_0
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
   SkillName: Fire 1
+  Icon: {fileID: 409160542, guid: 080cb6d98b00c2645b2c41df5f69bc78, type: 3}
   AttackType: 0
+  AttackType_Korean: "\uBD88"
   DamageCount: 1
   IsEnemyOnlySkill: 0

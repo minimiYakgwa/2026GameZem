@@ -15,7 +15,10 @@ public class EnemyManager : SingletonBehaviour<EnemyManager>
     {
         GameObject enemy = Instantiate(_enemyDataTable[currentLevel].CharacterPrefab, _spawnPosition.position, Quaternion.identity);
         enemy.transform.SetParent(transform);
-        enemy.GetComponent<CharacterBase>().SetDefaultData(_enemyDataTable[currentLevel]);
+
+        CharacterBase enemyBase = enemy.GetComponent<CharacterBase>();
+        enemyBase.SetDefaultData(_enemyDataTable[currentLevel]);
+        enemyBase.HpBar = InGameManager.Instance.InGameUIController.EnemyHpBar;
         return enemy;
     }
 }
