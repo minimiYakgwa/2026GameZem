@@ -1,16 +1,24 @@
 using UnityEngine;
 
-public class InGameManager : MonoBehaviour
+public class InGameManager : SingletonBehaviour<InGameManager>
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public InGameUIController InGameUIController;
+
+    protected override void Init()
     {
-        
+        IsDestroyOnLoad = true;
+
+        base.Init();
+
+        if (InGameUIController == null)
+        {
+            Debug.Log("InGameUIController is not Allocated.");
+        }
     }
 
-    // Update is called once per frame
-    void Update()
+    public void ResetGame()
     {
-        
+        BattleManager.Instance.SetPlayer();
+        StageManager.Instance.ResetStage();
     }
 }
